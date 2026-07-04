@@ -1,0 +1,10 @@
+{
+  "model": "claude-sonnet-5",
+  "results": [
+    {
+      "id": "01-bug-fatigue",
+      "gen_ok": true,
+      "lint": "LINT-FAIL"
+    }
+  ]
+}

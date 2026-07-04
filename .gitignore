@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Claude Code ローカル設定(個人の権限設定はコミットしない)
+.claude/settings.local.json
+
+# eval実行中の一時ファイル(通常は実行後に自動削除される)
+eval-results/**/_sysprompt-*.md

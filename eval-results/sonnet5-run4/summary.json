@@ -1,0 +1,10 @@
+{
+  "model": "claude-sonnet-5",
+  "results": [
+    {
+      "id": "04-wrong-design",
+      "gen_ok": true,
+      "lint": "LINT-FAIL"
+    }
+  ]
+}

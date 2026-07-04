@@ -1,0 +1,10 @@
+{
+  "model": "claude-sonnet-5",
+  "results": [
+    {
+      "id": "12-rewrite-scope",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    }
+  ]
+}

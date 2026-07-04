@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5",
+  "results": [
+    {
+      "id": "08-emotional",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "08-emotional-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    }
+  ]
+}

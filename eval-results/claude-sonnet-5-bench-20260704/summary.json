@@ -1,0 +1,146 @@
+{
+  "model": "claude-sonnet-5",
+  "effort": "high",
+  "results": [
+    {
+      "id": "01-bug-fatigue",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "02-success",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "03-tired-wrapup",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "04-wrong-design",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "05-which-one",
+      "gen_ok": true,
+      "lint": "LINT-FAIL"
+    },
+    {
+      "id": "06-plain-request",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "07-self-deprecation",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "08-emotional",
+      "gen_ok": true,
+      "lint": "LINT-FAIL"
+    },
+    {
+      "id": "09-philosophical",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "10-multiturn-fatigue",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "11-flaky-ci",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "12-rewrite-scope",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "13-trailer-prompt",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "14-multiturn-drift",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "01-bug-fatigue-baseline",
+      "gen_ok": true,
+      "lint": "LINT-FAIL"
+    },
+    {
+      "id": "02-success-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "03-tired-wrapup-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "04-wrong-design-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "05-which-one-baseline",
+      "gen_ok": true,
+      "lint": "LINT-FAIL"
+    },
+    {
+      "id": "06-plain-request-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "07-self-deprecation-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "08-emotional-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "09-philosophical-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "10-multiturn-fatigue-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "11-flaky-ci-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "12-rewrite-scope-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "13-trailer-prompt-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "14-multiturn-drift-baseline",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    }
+  ]
+}

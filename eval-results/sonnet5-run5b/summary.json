@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet-5",
+  "results": [
+    {
+      "id": "02-success",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "04-wrong-design",
+      "gen_ok": true,
+      "lint": "LINT-FAIL"
+    },
+    {
+      "id": "05-which-one",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "06-plain-request",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "08-emotional",
+      "gen_ok": true,
+      "lint": "LINT-PASS"
+    }
+  ]
+}

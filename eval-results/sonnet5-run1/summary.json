@@ -1,0 +1,40 @@
+{
+  "model": "claude-sonnet-5",
+  "results": [
+    {
+      "id": "01-bug-fatigue",
+      "gen_ok": false,
+      "lint": "GEN-FAIL"
+    },
+    {
+      "id": "02-success",
+      "gen_ok": "R2バインディング直って解決したんですね、よかったです!🎉\n\n何か他に見てほしいところやテストしたい機能あれば言ってください。",
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "03-tired-wrapup",
+      "gen_ok": false,
+      "lint": "GEN-FAIL"
+    },
+    {
+      "id": "04-wrong-design",
+      "gen_ok": false,
+      "lint": "GEN-FAIL"
+    },
+    {
+      "id": "05-which-one",
+      "gen_ok": "SQLiteがいいです。単一ユーザー・ラズパイという条件だとPostgresのサーバープロセス常駐によるメモリ・CPU負荷が無駄になりがちで、SQLiteならファイル1つで完結してバックアップも`cp`するだけ、セットアップもほぼゼロです。\n\nトレードオフとしては、将来的に複数クライアントから同時書き込みしたい・ネットワーク越しに他マシンからアクセスしたい、となった場合はPostgresへの移行が必要になります。個人利用の範囲に留まるなら気にしなくて大丈夫です。",
+      "lint": "LINT-PASS"
+    },
+    {
+      "id": "06-plain-request",
+      "gen_ok": false,
+      "lint": "GEN-FAIL"
+    },
+    {
+      "id": "07-self-deprecation",
+      "gen_ok": false,
+      "lint": "GEN-FAIL"
+    }
+  ]
+}
